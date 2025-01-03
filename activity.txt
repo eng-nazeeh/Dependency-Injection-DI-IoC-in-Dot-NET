@@ -26,3 +26,4 @@ Contribution on 2025-01-11T18:6:50 for M06.GroupingServices
 Contribution on 2025-01-12T16:37:10 for M02.DependencyInversionPrinciple
 Contribution on 2025-01-12T13:26:47 for M03.InversionOfControlPrinciple
 Contribution on 2025-01-12T17:2:14 for M07.ExtensionsVsDescriptors
+Contribution on 2025-01-3T13:8:5 for M05.CoreTemplatedServices
