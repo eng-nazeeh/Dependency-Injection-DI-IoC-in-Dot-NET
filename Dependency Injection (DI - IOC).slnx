@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M01.DependencyHell/M01.DependencyHell.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M02.DependencyInversionPrinciple/M02.DependencyInversionPrinciple.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M03.InversionOfControlPrinciple/M03.InversionOfControlPrinciple.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M04.ConstructorInjection/M04.ConstructorInjection.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M05.CoreTemplatedServices/M05.CoreTemplatedServices.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M06.GroupingServices/M06.GroupingServices.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M07.ExtensionsVsDescriptors/M07.ExtensionsVsDescriptors.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M08.MutlipleRegistrations/M08.MutlipleRegistration.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M09.KeyedServices/M09.KeyedServices.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M10.FactoryInstantiation/M10.FactoryInstantiation.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M11.ResolveServiceOnStartup/M11.ResolveServiceOnStartup.csproj" />
+  <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M12.ServiceLifeTime/M12.ServiceLifeTime.csproj" />
+</Solution>
