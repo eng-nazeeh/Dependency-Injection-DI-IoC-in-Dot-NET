@@ -30,3 +30,4 @@ Contribution on 2025-01-3T13:8:5 for M05.CoreTemplatedServices
 Contribution on 2025-01-3T16:25:35 for M07.ExtensionsVsDescriptors
 Contribution on 2025-01-4T15:11:20 for M02.DependencyInversionPrinciple
 Contribution on 2025-01-4T16:39:26 for M09.KeyedServices
+Contribution on 2025-01-4T17:48:20 for M04.ConstructorInjection
