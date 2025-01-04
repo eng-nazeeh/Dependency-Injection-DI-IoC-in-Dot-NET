@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
   <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M01.DependencyHell/M01.DependencyHell.csproj" />
   <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M02.DependencyInversionPrinciple/M02.DependencyInversionPrinciple.csproj" />
   <Project Path="D:/My freelance WORK/.NET 10/DI/DI/M03.InversionOfControlPrinciple/M03.InversionOfControlPrinciple.csproj" />
