@@ -33,3 +33,4 @@ Contribution on 2025-01-4T16:39:26 for M09.KeyedServices
 Contribution on 2025-01-4T17:48:20 for M04.ConstructorInjection
 Contribution on 2025-01-4T10:11:12 for M08.MutlipleRegistrations
 Contribution on 2025-01-4T17:34:25 for M02.DependencyInversionPrinciple
+Contribution on 2025-01-5T15:52:59 for M06.GroupingServices
