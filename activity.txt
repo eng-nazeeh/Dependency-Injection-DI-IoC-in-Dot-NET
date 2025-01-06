@@ -6,3 +6,4 @@ Contribution on 2025-01-4T14:58:53 for M04.ConstructorInjection
 Contribution on 2025-01-5T14:54:41 for M09.KeyedServices
 Contribution on 2025-01-5T16:52:6 for M09.KeyedServices
 Contribution on 2025-01-6T10:21:35 for M02.DependencyInversionPrinciple
+Contribution on 2025-01-6T17:46:53 for M12.ServiceLifeTime
