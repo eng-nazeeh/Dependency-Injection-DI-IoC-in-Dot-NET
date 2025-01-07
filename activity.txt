@@ -10,3 +10,4 @@ Contribution on 2025-01-6T17:46:53 for M12.ServiceLifeTime
 Contribution on 2025-01-6T12:39:16 for M06.GroupingServices
 Contribution on 2025-01-6T12:19:18 for M10.FactoryInstantiation
 Contribution on 2025-01-6T15:13:54 for M09.KeyedServices
+Contribution on 2025-01-7T12:28:14 for M01.DependencyHell
