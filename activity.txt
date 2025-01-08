@@ -35,3 +35,4 @@ Contribution on 2025-01-4T10:11:12 for M08.MutlipleRegistrations
 Contribution on 2025-01-4T17:34:25 for M02.DependencyInversionPrinciple
 Contribution on 2025-01-5T15:52:59 for M06.GroupingServices
 Contribution on 2025-01-5T10:20:6 for M11.ResolveServiceOnStartup
+Contribution on 2025-01-8T12:55:8 for M02.DependencyInversionPrinciple
