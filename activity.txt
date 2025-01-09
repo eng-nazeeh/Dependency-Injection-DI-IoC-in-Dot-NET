@@ -40,3 +40,4 @@ Contribution on 2025-01-8T13:52:39 for M01.DependencyHell
 Contribution on 2025-01-8T14:40:35 for M11.ResolveServiceOnStartup
 Contribution on 2025-01-8T9:57:48 for M06.GroupingServices
 Contribution on 2025-01-8T12:42:58 for M01.DependencyHell
+Contribution on 2025-01-9T16:50:47 for M05.CoreTemplatedServices
