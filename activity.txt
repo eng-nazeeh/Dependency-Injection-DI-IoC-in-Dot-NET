@@ -14,3 +14,4 @@ Contribution on 2025-01-7T12:28:14 for M01.DependencyHell
 Contribution on 2025-01-7T17:56:47 for M05.CoreTemplatedServices
 Contribution on 2025-01-7T12:2:39 for M02.DependencyInversionPrinciple
 Contribution on 2025-01-7T13:4:12 for M10.FactoryInstantiation
+Contribution on 2025-01-9T9:3:30 for M04.ConstructorInjection
