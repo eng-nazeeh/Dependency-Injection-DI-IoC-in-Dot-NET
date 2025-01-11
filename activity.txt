@@ -20,3 +20,4 @@ Contribution on 2025-01-10T11:8:57 for M12.ServiceLifeTime
 Contribution on 2025-01-10T15:53:20 for M05.CoreTemplatedServices
 Contribution on 2025-01-11T9:14:49 for M02.DependencyInversionPrinciple
 Contribution on 2025-01-11T11:53:0 for M01.DependencyHell
+Contribution on 2025-01-11T17:45:16 for M02.DependencyInversionPrinciple
