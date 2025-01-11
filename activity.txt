@@ -18,3 +18,4 @@ Contribution on 2025-01-9T9:3:30 for M04.ConstructorInjection
 Contribution on 2025-01-9T13:56:41 for M06.GroupingServices
 Contribution on 2025-01-10T11:8:57 for M12.ServiceLifeTime
 Contribution on 2025-01-10T15:53:20 for M05.CoreTemplatedServices
+Contribution on 2025-01-11T9:14:49 for M02.DependencyInversionPrinciple
