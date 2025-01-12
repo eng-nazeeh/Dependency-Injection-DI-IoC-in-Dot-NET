@@ -51,3 +51,4 @@ Contribution on 2025-01-11T10:55:33 for M03.InversionOfControlPrinciple
 Contribution on 2025-01-11T13:55:1 for M03.InversionOfControlPrinciple
 Contribution on 2025-01-12T14:46:16 for M12.ServiceLifeTime
 Contribution on 2025-01-12T11:7:47 for M09.KeyedServices
+Contribution on 2025-01-12T15:19:40 for M08.MutlipleRegistrations
